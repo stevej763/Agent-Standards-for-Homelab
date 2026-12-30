@@ -1,8 +1,8 @@
 # Default stack
 
-These are defaults, not mandates. Pick the smallest tier that fits. If a different framework
-would clearly suit the project better (say Next.js for public pages that need SEO), recommend it
-with the reason before building, and once agreed record it as an exception in `AGENTS.md`.
+Pick the smallest tier that fits. Like every standard, these are defaults (see "Defaults, not
+dogma" in `core.md`): if a different framework would suit the project better, say Next.js for
+public pages that need SEO, ask before building.
 
 ## Tier 1: static or client-only app (tools, games, single page)
 - Vite + TypeScript (strict), no framework unless the UI needs one; Three.js for 3D.

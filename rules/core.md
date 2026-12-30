@@ -4,6 +4,12 @@ These rules apply to every project under `~/dev` unless the project's own `AGENT
 otherwise. A project exception must name the rule it replaces ("Instead of the default X, this
 project uses Y because Z"). Source of truth: `~/dev/agent-standards` (edit there, not in a project).
 
+## Defaults, not dogma
+Apart from the safety rules below, every standard is a strong default, not a requirement. If you
+think a different approach would serve this project better, raise it as a question before
+building: what you'd do instead, why, and what it costs. Then wait for my decision; never
+deviate silently. Once agreed, record it as an exception in the project's `AGENTS.md`.
+
 ## Context
 - Personal, self-hosted apps, run in Docker on a home server and reached over the LAN. Usually
   single-user or a handful of users. Prefer simple and robust over scalable.
@@ -13,7 +19,7 @@ project uses Y because Z"). Source of truth: `~/dev/agent-standards` (edit there
   (use `node:sqlite`, not `better-sqlite3`).
 - British English in UI text, docs and commit messages.
 
-## Non-negotiables
+## Safety rules (always apply; don't propose alternatives)
 1. Live data is read-only. The running Docker copy of an app, and any `data/` folder or database
    it uses, belongs to the user: read it if useful, never write to it. Test against a throwaway
    instance (own port, in-memory or temporary database), then stop it.
@@ -21,6 +27,8 @@ project uses Y because Z"). Source of truth: `~/dev/agent-standards` (edit there
    asked in this conversation.
 3. No secrets in git, logs, URLs, responses or error messages. Required secrets have no defaults:
    the app refuses to start and names what's missing.
+
+## Working defaults
 4. No stubs or TODOs left behind. Anything added must work end to end, or not be added.
 5. Prefer the simplest working implementation. When a requirement is ambiguous, pick something
    reasonable and record it in the README under "Judgment calls".

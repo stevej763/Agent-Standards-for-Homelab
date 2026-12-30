@@ -29,6 +29,10 @@ What the projects in `~/dev` used when these standards were first written.
   `add-auth` skill so it loads only when needed.
 - Tier 2 runs TypeScript with native Node type stripping, not `tsx`.
 
+## Decided (30 Dec 2026)
+- Every standard is a default except the three safety rules in `core.md` (live data, git
+  pushes and PRs, secrets). Agents raise a better approach as a question and I decide.
+
 ## Open (decide, then update `rules/`)
 1. JWT in formula-forecast: move to the session model when next touched?
 2. A real starter template (`template/`) copied from folio, instead of the new-project skill
