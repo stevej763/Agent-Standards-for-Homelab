@@ -9,8 +9,9 @@
 ## While building
 - Git: one branch (and worktree, where the project has scripts for it) per piece of work, named
   `feature/`, `fix/` or `chore/` + kebab-case topic. Never work directly on `main`.
-- On the branch, commit each coherent step without being asked, and keep every commit building. Subject: short, imperative, sentence
-  case, no prefix or full stop; a body when the why isn't obvious. Stage specific files, never
+- On the branch, commit each coherent step without being asked, and keep every commit building.
+  Subject: short, imperative, sentence case, no prefix or full stop; a body when the why isn't
+  obvious. No `Co-Authored-By` or other agent attribution lines. Stage specific files, never
   `git add -A`. Never commit `.env`, build output or test results.
 - Run only the tests you're touching while working; the full suite before calling it done.
 - Tests never wait on real time: inject clocks, limiters and delays.
